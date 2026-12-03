@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "十祇家 木屋町御池個室店",
+    "weeklyHours": {
+      "日曜日の営業時間": "17:00-22:30",
+      "月曜日の営業時間": "17:00-22:30",
+      "火曜日の営業時間": "17:00-22:30",
+      "水曜日の営業時間": "17:00-22:30",
+      "木曜日の営業時間": "17:00-22:30",
+      "金曜日の営業時間": "17:00-22:30",
+      "土曜日の営業時間": "17:00-22:30"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=12489545674324330326"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=12489545674324330326",
+    "https://sites.google.com/view/togiyakiyamachi/",
+    "https://r.gnavi.co.jp/7vgprha60000/"
+  ],
+  "photoSource": {
+    "folder": "1QVfKNv26qAoNtJ3rNJJFDpk_EPVE7T4N",
+    "hero": {
+      "driveId": "1aLZbM7QB3UfnUoFUoHjaaOZKj5zl5DT-",
+      "title": "IMG_4886.JPG",
+      "width": 640,
+      "height": 428
+    },
+    "detail": {
+      "driveId": "1vN2LiuO3_IjdCSreuMs64_xGqEtIrmcW",
+      "title": "IMG_4873.JPG",
+      "width": 1400,
+      "height": 933
+    }
+  },
+  "omissions": [
+    "Googleは夕方17〜22:30のみ、公式は昼12〜14:30予約コースあり。昼は通常営業時間と混ぜず予約相談の条件で記載。",
+    "Google最大50名、公式最大48名/フロア26名からの差異につき人数の固定値省略。",
+    "Instagram URLはGoogle投稿・既存店舗資料由来。直接HTTPは環境DNS制限、Web経由もInstagram取得不可のためプロフィール本文は未検証。公開前の最終URL確認は親へ引き継ぎ。",
+    "通常営業時間はGoogle CSVを優先しJP・ENを統一。公式・予約媒体の差分は顧客向け本文に調査報告として掲載しない。"
+  ]
+}
